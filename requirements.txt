@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+faker
+plotly
+reportlab
+streamlit-autorefresh
